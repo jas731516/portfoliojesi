@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/static/css/main.2daaca09.css",
+    "main.js": "/static/js/main.e4cc425e.js",
+    "static/media/jewls.png": "/static/media/jewls.f14649c92551e37662f6.png",
+    "static/media/rest.PNG": "/static/media/rest.e117b84a3bf51a5bdda0.PNG",
+    "static/media/hulu.jpg": "/static/media/hulu.18d137c46783c8b16246.jpg",
+    "static/media/shoe.PNG": "/static/media/shoe.83fe64828685f6607341.PNG",
+    "static/media/profile.jpg": "/static/media/profile.aa78f0b978a978e5e33a.jpg",
+    "static/media/db.png": "/static/media/db.e42d28391597ae82e2ca.png",
+    "static/media/express.png": "/static/media/express.c2e22c634a7336cbe298.png",
+    "static/media/react.png": "/static/media/react.85fdbe6d8d4571a01ba6.png",
+    "static/media/postman.png": "/static/media/postman.ae914e73894cc57556b5.png",
+    "static/media/sps.PNG": "/static/media/sps.90028a1b7ac8a087fb5a.PNG",
+    "static/media/node.png": "/static/media/node.9fea1c7da2bd42ab93bf.png",
+    "static/media/movie.PNG": "/static/media/movie.9ff2b5f309e0d2bf46d6.PNG",
+    "static/media/mongo.png": "/static/media/mongo.7a16fc61d457c9e340e2.png",
+    "static/media/bootstrap.png": "/static/media/bootstrap.e94a80856cc0cb492938.png",
+    "static/media/js.png": "/static/media/js.8618298aa7a3f221cfc1.png",
+    "static/media/api.png": "/static/media/api.fb931df4b41f84fd4ae2.png",
+    "static/media/css.png": "/static/media/css.500290fdc2b1373467f9.png",
+    "index.html": "/index.html",
+    "main.2daaca09.css.map": "/static/css/main.2daaca09.css.map",
+    "main.e4cc425e.js.map": "/static/js/main.e4cc425e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2daaca09.css",
+    "static/js/main.e4cc425e.js"
+  ]
+}
